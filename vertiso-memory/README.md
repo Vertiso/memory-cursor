@@ -5,19 +5,29 @@ server plus the session skills in one step. Durable recall, hybrid search, and
 cross-session handoffs and checkpoints, with browser OAuth and no API key to
 paste.
 
-## Install the full plugin from GitHub
+## Install from the Cursor Marketplace
 
-Until the Marketplace listing is live, clone the public repository and copy
-the plugin into Cursor's local plugin directory:
+Vertiso Memory is in the
+[Cursor Marketplace](https://cursor.com/marketplace/vertiso). Open the listing
+and click **Add to Cursor**, or run this command in Cursor:
+
+```text
+/add-plugin vertiso-memory
+```
+
+This installs the remote MCP configuration and all four session skills:
+`checkpoint`, `handoff`, `handoff-resume`, and `wrap-up`.
+
+## Install a local copy from GitHub
+
+To install from source, clone the public repository and copy the plugin into
+Cursor's local plugin directory:
 
 ```bash
 git clone https://github.com/Vertiso/memory-cursor.git
 mkdir -p ~/.cursor/plugins/local
 cp -R memory-cursor/vertiso-memory ~/.cursor/plugins/local/vertiso-memory
 ```
-
-This installs the remote MCP configuration and all four session skills:
-`checkpoint`, `handoff`, `handoff-resume`, and `wrap-up`.
 
 Use a physical copy. Cursor rejects a symlink whose target is outside its local
 plugin directory. Restart Cursor or run **Developer: Reload Window**.
@@ -84,9 +94,9 @@ MCP only; bundled skills not included. Put this configuration in
 ```
 
 A bare URL is sufficient: Cursor reads the protected-resource metadata, runs
-Dynamic Client Registration, and prompts the browser sign-in. The "Add to
-Cursor" deeplink at https://memory.vertiso.ai/docs/install is this same
-MCP-only fallback.
+Dynamic Client Registration, and prompts the browser sign-in. The "Add MCP
+server to Cursor" button at https://memory.vertiso.ai/docs/install is this
+same MCP-only fallback.
 
 ## Availability
 
