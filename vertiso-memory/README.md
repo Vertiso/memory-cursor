@@ -1,15 +1,16 @@
-# Vertiso Memory for Cursor
+# Vertiso Memory for Grok Build (formerly Cursor)
 
-Official Cursor plugin for Vertiso Memory: add the remote, user-owned memory MCP
+Official Grok Build plugin for Vertiso Memory. Cursor is now Grok Build; this
+plugin works in Grok Build and Grok Bot. Add the remote, user-owned memory MCP
 server plus the session skills in one step. Durable recall, hybrid search, and
 cross-session handoffs and checkpoints, with browser OAuth and no API key to
 paste.
 
-## Install from the Cursor Marketplace
+## Install from the Grok Build Marketplace
 
 Vertiso Memory is in the
-[Cursor Marketplace](https://cursor.com/marketplace/vertiso). Open the listing
-and click **Add to Cursor**, or run this command in Cursor:
+[Grok Build Marketplace](https://cursor.com/marketplace/vertiso). Open the
+listing and click **Add**, or run this command in Grok Build:
 
 ```text
 /add-plugin vertiso-memory
@@ -21,7 +22,7 @@ This installs the remote MCP configuration and all four session skills:
 ## Install a local copy from GitHub
 
 To install from source, clone the public repository and copy the plugin into
-Cursor's local plugin directory:
+the Grok Build local plugin directory:
 
 ```bash
 git clone https://github.com/Vertiso/memory-cursor.git
@@ -29,13 +30,13 @@ mkdir -p ~/.cursor/plugins/local
 cp -R memory-cursor/vertiso-memory ~/.cursor/plugins/local/vertiso-memory
 ```
 
-Use a physical copy. Cursor rejects a symlink whose target is outside its local
-plugin directory. Restart Cursor or run **Developer: Reload Window**.
+Use a physical copy. Grok Build skips a symlink whose target is outside its
+local plugin directory. Restart Grok Build or run **Developer: Reload Window**.
 
 ## Recommended: bootstrap memory each session
 
-For reliable memory, add a bootstrap instruction to your Cursor Rules (a User
-Rule or a project rule):
+For reliable memory, add a bootstrap instruction to your Grok Build rules (a
+User Rule or a Project Rule):
 
 <!-- BEGIN bootstrap-instruction -->
 > Vertiso Memory (vmem) is my persistent memory across every tool and session.
@@ -54,7 +55,7 @@ Rule or a project rule):
 
 ## Manifest compatibility
 
-Cursor reads `vertiso-memory/.cursor-plugin/plugin.json`. The matching
+Grok Build reads `vertiso-memory/.cursor-plugin/plugin.json`. The matching
 `vertiso-memory/.plugin/plugin.json` file is a compatibility copy for tooling
 that implements the vendor-neutral Open Plugins layout. The two files are
 intentionally byte-for-byte identical, and the upstream release checks reject
@@ -93,9 +94,9 @@ MCP only; bundled skills not included. Put this configuration in
 { "mcpServers": { "vertiso-memory": { "url": "https://memory.vertiso.ai/mcp" } } }
 ```
 
-A bare URL is sufficient: Cursor reads the protected-resource metadata, runs
-Dynamic Client Registration, and prompts the browser sign-in. The "Add MCP
-server to Cursor" button at https://memory.vertiso.ai/docs/install is this
+A bare URL is sufficient: Grok Build reads the protected-resource metadata,
+runs Dynamic Client Registration, and prompts the browser sign-in. The "Add MCP
+server to Grok Build" button at https://memory.vertiso.ai/docs/install is this
 same MCP-only fallback.
 
 ## Availability
