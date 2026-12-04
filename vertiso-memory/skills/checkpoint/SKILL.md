@@ -18,7 +18,7 @@ Checkpoint is the capture *engine*; handoff and wrap-up are terminal wrappers ov
 **Announce:** "Using the checkpoint skill to save selected session context to Vertiso Memory."
 
 **CLI fallback:** when you call vmem through the `vmem` CLI instead of the MCP tools, run it as
-`vmem --agent cursor <command>`, so your writes are attributed to this client.
+`vmem --agent grok <command>`, so your writes are attributed to this client.
 
 ## Consent boundary
 
